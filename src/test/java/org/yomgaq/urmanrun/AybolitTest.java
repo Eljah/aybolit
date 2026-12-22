@@ -22,5 +22,10 @@ class AybolitTest {
   assertTrue(Double.isInfinite(Aybolit.route(g,assigned,java.util.List.of(),1).distance()));
   Walk.vs.clear();
  }
+ @Test void detailsAreSpatiallyPartitioned(@org.junit.jupiter.api.io.TempDir java.nio.file.Path tmp)throws Exception{
+  var rows=Barabus.J.createArrayNode();rows.add(Barabus.arr("a","door","address",49.1,55.8));rows.add(Barabus.arr("b","door","address",49.3,55.8));
+  var keys=Aybolit.writeDetailCells(rows,tmp);assertEquals(2,keys.size());int count=0;
+  for(var k:keys)count+=Barabus.J.readTree(tmp.resolve(k.asText()+".json").toFile()).size();assertEquals(2,count);
+ }
  @Test void travelThresholds(){for(int speed:Aybolit.SPEEDS)assertEquals(60.0,1000*speed*60.0/(1000*speed));}
 }

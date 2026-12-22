@@ -9,6 +9,7 @@ import static org.yomgaq.urmanrun.Barabus.*;
 public final class Aybolit {
  static final String[] MODES={"therapy","infectious"};
  static final int[] SPEEDS={2,3,4,5};
+ static final int DETAIL_Z=15;
  static final Map<String,String> ALIASES=new LinkedHashMap<>();
  static {
   for(String s:new String[]{"Маршала Чуйкова|Чуйкова","Фатыха Амирхана|Амирхана","Мусина","Адоратского","Кадышевская","Проспект Ямашева|Ямашева","Академика Лаврентьева|Лаврентьева","Гаврилова","Проспект Победы|Пр. Победы","Академика Сахарова|Сахарова","Академика Глушко|Глушко","Рашида Вагапова|Вагапова","Хайдара Бигичева|Бигичева","Джаудата Файзи|Файзи","Мамадышский тракт","Дуслык","Переулок Дуслык|Пер.Дуслык","Туганлык","Ауфара Закиева|Закиева","Новоселья","Тыныч","Крутая","Магистральная","Кайбицкая|Кайбицкой","Минская","Ломжинская","Юлиуса Фучика|Ю. Фучика","Чишмяле","Ноксинский спуск|Н. Спуск","Чингиза Айтматова|Ч. Айтматова","Академика Завойского|Завойского"}){
@@ -78,9 +79,15 @@ public final class Aybolit {
   for(Snap s:snaps)for(int v:g.states.get(s.vertex()))if((g.outgoing[v]&bit)!=0&&r.root()[v]>=0){double d=s.m()+r.d()[v];if(d<distance){distance=d;best=v;at=s;}}
   return new Route(best,at,distance);
  }
+ /** Keep address details in small spatial cells. The frontend requests cells only on click. */
+ static ArrayNode writeDetailCells(ArrayNode rows,Path root)throws Exception{
+  Map<String,ArrayNode> cells=new TreeMap<>();
+  for(JsonNode h:rows){int x=(int)Math.floor(Tiles.wx(h.get(3).asDouble(),DETAIL_Z)/Tiles.SIZE),y=(int)Math.floor(Tiles.wy(h.get(4).asDouble(),DETAIL_Z)/Tiles.SIZE);cells.computeIfAbsent(x+"/"+y,k->J.createArrayNode()).add(h);}
+  ArrayNode keys=J.createArrayNode();for(var e:cells.entrySet()){Path file=root.resolve(e.getKey()+".json");Files.createDirectories(file.getParent());J.writeValue(file.toFile(),e.getValue());keys.add(e.getKey());}return keys;
+ }
  static void calculate(Intake in,Network g,Path pages,int max)throws Exception{
   Files.createDirectories(pages);var summary=J.createObjectNode();summary.put("model","aybolit-v1");summary.put("sourceAddressKeys",in.sourceKeys.size());summary.put("addressConflicts",in.conflicts.size());summary.put("excludedSourceRows",in.skippedRows);summary.put("houses",in.input.houses());summary.put("origins",in.input.origins().size());
-  summary.set("speeds",J.valueToTree(SPEEDS));summary.put("maxZoom",max);summary.put("normMinutes",60);summary.put("partial",true);
+  summary.set("speeds",J.valueToTree(SPEEDS));summary.put("maxZoom",max);summary.put("normMinutes",60);summary.put("detailZoom",DETAIL_Z);summary.put("partial",true);
   ArrayNode fs=summary.putArray("facilities");for(var f:in.clinics){ObjectNode row=(ObjectNode)f.data.deepCopy();row.put("lon",f.lon).put("lat",f.lat);fs.add(row);}
   var profiles=summary.putObject("profiles");List<Origin> origins=in.input.origins();
   Map<String,Integer> ci=new HashMap<>();for(int i=0;i<in.clinics.size();i++)ci.put(in.clinics.get(i).id,i);
@@ -134,7 +141,7 @@ public final class Aybolit {
     for(int i=0;i<origins.size();i++)if(distances[i]==-2){var h=origins.get(i);unknown+=h.weight();}
     if(Math.abs(assigned+unknown-in.input.weight())>1e-4)throw new AssertionError("Weight accounting");
     ObjectNode info=profiles.putObject(mode+"-"+PROFILE[p]);info.put("assignedWeight",round(assigned)).put("unknownWeight",round(unknown)).put("unreachableWeight",round(unreachable)).put("assignedOrigins",assignedCount).put("assignedHouses",houseIds.size());info.set("within",J.valueToTree(within));info.set("above",J.valueToTree(above));
-    Files.createDirectories(pages.resolve("details"));J.writeValue(pages.resolve("details").resolve(mode+"-"+PROFILE[p]+".json").toFile(),details);
+    info.set("detailCells",writeDetailCells(details,pages.resolve("details").resolve(mode+"-"+PROFILE[p])));
     for(int k=0;k<SPEEDS.length;k++){if(Math.abs(within[k]+above[k]+unreachable-assigned)>1e-4)throw new AssertionError("Norm accounting");Tiles.render(mode+"-"+PROFILE[p]+"-"+SPEEDS[k],marks.get(k),pages,max);}
     System.out.printf(Locale.ROOT,"%s %s: houses=%d, weight=%.1f unknown=%.1f unreachable=%.1f%n",mode,PROFILE[p],houseIds.size(),assigned,unknown,unreachable);
    }

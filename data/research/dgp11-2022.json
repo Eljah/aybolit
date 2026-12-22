@@ -1,0 +1,4670 @@
+{
+  "source": "https://kdgp11.ru/wp-content/uploads/2021/12/dp11-territoriya-obsluzhivaniya-na-01-01-2022.pdf",
+  "effectiveDate": "2022-01-01",
+  "downloadDate": "2026-12-22",
+  "sha256": "cf7cc708975938852ca3ed3aab2feded6ba0bd5228f6b4f53508f6d435dcec23",
+  "status": "historical; not confirmed as current; not used for 2026 results",
+  "type": "pediatrics",
+  "rows": [
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "10 лет Октября",
+      "houseRule": "все",
+      "locality": "10 лет Октября"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "10-я Давликеевская",
+      "houseRule": "Н(15-29), Ч(8-14), 23А",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "10-я Давликеевская",
+      "houseRule": "1-7, 1А, 1Б, 2А, 2Б, 2В, 3А, 7А, 9/28, 13, 13А",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "10-я Новосельская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "11-я Давликеевская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "12-я Давликеевская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "12-я Новосельская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "13-я Давликеевская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420064",
+      "street": "1-й Медицинский пер.",
+      "houseRule": "1-28,42",
+      "locality": "Медгородок-3"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "1-й Юл Урам пер",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "1-я Аральская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "1-я Березниковская",
+      "houseRule": "Н(1-29), Ч(2-30), 6А, 8А,12А, 16А, 24А",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "1-я Давликеевская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "1-я Елабужская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "1-я Заводская",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "1-я Земляничная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "1-я Ладожская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "1-я Отарская",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "1-я Победиловская",
+      "houseRule": "все",
+      "locality": "Новое Победилово"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "1-я Приовражная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "1-я Рядовая",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "1-я Столбищенская",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420054",
+      "street": "1-я Тракторная",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "1-я Угловая",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 1,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420064",
+      "street": "2-й Медицинский пер.",
+      "houseRule": "1--8",
+      "locality": "Медгородок-3"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "2-й Рубежный пер.",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "2-й Юл Урам пер",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "2-я Аральская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "2-я Березниковская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 1,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420059",
+      "street": "2-я Бригадная",
+      "houseRule": "1--93",
+      "locality": ""
+    },
+    {
+      "page": 1,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "5",
+      "postcode": "420049",
+      "street": "2-я Газовая",
+      "houseRule": "3, 5к.1, 5к.2, 7",
+      "locality": ""
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420054",
+      "street": "2-я Гаражная",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 1,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "2-я Давликеевская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "2-я Елабужская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "2-я Землемерная",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "2-я Земляничная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "2-я Комбайнерская",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "2-я Ладожская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "2-я Нижнекамская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "2-я Новосельская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "2-я Отарская",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "2-я Победиловская",
+      "houseRule": "все",
+      "locality": "Новое Победилово"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "2-я Поперечно-Резвая",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "2-я Приовражная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "2-я Рубежная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "2-я Рядовая",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "2-я Столбищенская",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "2-я Тихорецкая",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420054",
+      "street": "2-я Тракторная",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 2,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "2-я Туринская",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "2-я Юл Урам",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 2,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420064",
+      "street": "3-й Медицинский пер.",
+      "houseRule": "1--5",
+      "locality": "Медгородок-3"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "3-я Давликеевская",
+      "houseRule": "Н(57-75), Ч(72-98)",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "3-я Давликеевская",
+      "houseRule": "Ч(2-70), Н(1-55), 30А, 39А",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "3-я Новосельская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "3-я Отарская",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "3-я Победиловская",
+      "houseRule": "все",
+      "locality": "Новое Победилово"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "3-я Рубежная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420054",
+      "street": "3-я Тракторная",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "40 лет Победы",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "4-я Давликеевская",
+      "houseRule": "Ч(48-126), Н(43-123), 53А, 67А, 111А",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "4-я Давликеевская",
+      "houseRule": "Ч(2-46), Н(1-41), 4А, 13А, 13Б",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "4-я Заводская",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "4-я Новосельская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "4-я Отарская",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "4-я Победиловская",
+      "houseRule": "все",
+      "locality": "Новое Победилово"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "4-я Рубежная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420054",
+      "street": "4-я Тракторная",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "5-я Давликеевская",
+      "houseRule": "(15-105)",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "5-я Давликеевская",
+      "houseRule": "(1-14)",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "5-я Новосельская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "5-я Отарская",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 2,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "5-я Победиловская",
+      "houseRule": "все",
+      "locality": "Новое Победилово"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "5-я Рубежная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "6-я Давликеевская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "6-я Новосельская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "6-я Отарская",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "7-я Давликеевская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "7-я Новосельская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "8-я Давликеевская",
+      "houseRule": "Ч(28-88), 88А",
+      "locality": "Мирный"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "8-я Давликеевская",
+      "houseRule": "Ч(2-26), Н(1-53), 6А, 10А, 12А, 21А, 35А, 35Б, 39А,",
+      "locality": "Мирный"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "8-я Новосельская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "8-я Отарская",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "9-я Давликеевская",
+      "houseRule": "18а, 33",
+      "locality": "Мирный"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "9-я Давликеевская",
+      "houseRule": "(1-22)",
+      "locality": "Мирный"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "9-я Новосельская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 3,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420138",
+      "street": "Абуладзе",
+      "houseRule": "1--37",
+      "locality": "Медгородок-3"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Авангардная",
+      "houseRule": "Ч(56-60),Н(119-129), 56к2, 60/2, 66, 66к2, 66к3, 68,",
+      "locality": ""
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Авангардная",
+      "houseRule": "Н(1-55),Ч(2-48),(149-167),25А,30А,32А,40Б,55А,",
+      "locality": "Воскресенское"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420054",
+      "street": "Авангардная",
+      "houseRule": "50, 52, 54, Н(85-91)",
+      "locality": ""
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Авангардный пер",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 3,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "2",
+      "postcode": "420059",
+      "street": "Агрономическая",
+      "houseRule": "76, 78, 80",
+      "locality": ""
+    },
+    {
+      "page": 3,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "5",
+      "postcode": "420049",
+      "street": "Агрономическая",
+      "houseRule": "4, 6, 13,14, 16, 18, 20",
+      "locality": ""
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Адмирала Ушакова",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 3,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420011",
+      "street": "Азамат",
+      "houseRule": "3--85",
+      "locality": "Азамат"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Айни Садретдинова",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Акварельная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Актайская",
+      "houseRule": "1,3, 9, 11",
+      "locality": ""
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420054",
+      "street": "Актайская",
+      "houseRule": "7а, 7,13,15,17",
+      "locality": ""
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Алебастровая",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Александра Ключерѐва",
+      "houseRule": "все",
+      "locality": "Казанская усадьба"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Алмалы",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 3,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420064",
+      "street": "Андрея Адо",
+      "houseRule": "13,13Б,15,16,17",
+      "locality": "микрорайон М14"
+    },
+    {
+      "page": 3,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Артельная",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420022",
+      "street": "Ахтямова",
+      "houseRule": "7а",
+      "locality": "Старо-Татарская Слобода"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Ачинская",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 3,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Бажова",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 3,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "12",
+      "postcode": "420064",
+      "street": "Баки Урманче",
+      "houseRule": "6, 8",
+      "locality": "Солнечный город"
+    },
+    {
+      "page": 3,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "12",
+      "postcode": "420064",
+      "street": "Баки Урманче",
+      "houseRule": "4к1, 4к2, 4к3, 4к4",
+      "locality": "Солнечный город Супер"
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "14",
+      "postcode": "420064",
+      "street": "Баки Урманче",
+      "houseRule": "1, 5, 7",
+      "locality": "Солнечный город"
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "20",
+      "postcode": "420064",
+      "street": "Баки Урманче",
+      "houseRule": "9, 10, 11, 11к1,11к3,11б к.1,2,3,4",
+      "locality": "Солнечный город"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Балашовская",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Балканская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Барнаульская",
+      "houseRule": "все",
+      "locality": "Первомайский"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Башкирская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420064",
+      "street": "Безоблачная",
+      "houseRule": "1--8",
+      "locality": "Лесной городок"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Белорусская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Белостокская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Береговая (Старое Победилово)",
+      "houseRule": "все",
+      "locality": "Старое Победилово"
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420064",
+      "street": "Березовая (Лесной городок)",
+      "houseRule": "6--36",
+      "locality": "Лесной городок"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Березовая (Петровский)",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Березовая роща",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420011",
+      "street": "Благодатная",
+      "houseRule": "1--25",
+      "locality": "Азамат"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Бодрая",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420022",
+      "street": "Болгар",
+      "houseRule": "все",
+      "locality": "Плетени"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Борисковская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "1",
+      "postcode": "420059",
+      "street": "Ботаническая",
+      "houseRule": "9, 10а, 11, 14, 16, 20, 23/31",
+      "locality": ""
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "4",
+      "postcode": "420059",
+      "street": "Ботаническая",
+      "houseRule": "13, 15, 17",
+      "locality": ""
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420059",
+      "street": "Братьев Батталовых",
+      "houseRule": "20к1, 20к2, 6к2, 6к3",
+      "locality": "ЖК \"Палитра\""
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Братьев Касимовых",
+      "houseRule": "6, 6а, 8, 10, 16, 18",
+      "locality": "Горки-1"
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420059",
+      "street": "Бригадная",
+      "houseRule": "10--46",
+      "locality": ""
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420064",
+      "street": "Брусничная (Лесной городок)",
+      "houseRule": "1--34",
+      "locality": "Лесной городок"
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Брянская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Бульварная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Бутырская",
+      "houseRule": "все",
+      "locality": "Первомайский"
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Бутырский пер.",
+      "houseRule": "все",
+      "locality": "Первомайский"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Варганова",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420022",
+      "street": "Ватутина",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Весенняя",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Виталия Синицына",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Витебская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Вишневая",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Владимира Кулагина",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420048",
+      "street": "Военный 34-й городок",
+      "houseRule": "381",
+      "locality": ""
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Военный городок-2",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 4,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Военный городок-33",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Волжская",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 4,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "Волнистая",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Воскресенская",
+      "houseRule": "все",
+      "locality": "Воскресенское"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420021",
+      "street": "Габдуллы Тукая",
+      "houseRule": "102,106а,126",
+      "locality": ""
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Гагарина (Отары)",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 5,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "5",
+      "postcode": "420049",
+      "street": "Газовая",
+      "houseRule": "4, 6, 6А, 7, 7А, 14,17, 19",
+      "locality": ""
+    },
+    {
+      "page": 5,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "14",
+      "postcode": "420011",
+      "street": "Гарифа Ахунова",
+      "houseRule": "2, 6",
+      "locality": "Солнечный город"
+    },
+    {
+      "page": 5,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "20",
+      "postcode": "420011",
+      "street": "Гарифа Ахунова",
+      "houseRule": "11, 16, 16а, 18, 20, 22",
+      "locality": "Солнечный город"
+    },
+    {
+      "page": 5,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Героев Хасана",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Глазунова",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Горийская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 5,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Горная",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Грибная (Петровский)",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Грунтовая",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Гульшат Зайнашевой",
+      "houseRule": "все",
+      "locality": "Казанская усадьба"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420012",
+      "street": "Гумера Гали",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Давликеевская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 5,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Дальневосточная",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Дальне-Кабанная",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 5,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "1",
+      "postcode": "420059",
+      "street": "Дальняя",
+      "houseRule": "все",
+      "locality": "им. Лозовского"
+    },
+    {
+      "page": 5,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420059",
+      "street": "Даурская",
+      "houseRule": "2, 3, 8а, 10, 12, 16,16а, 16б, 16в",
+      "locality": ""
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Даутовой",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Дачная (10 лет Октября)",
+      "houseRule": "все",
+      "locality": "10 лет Октября"
+    },
+    {
+      "page": 5,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Двинская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Дегтярева",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 5,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Депутатская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Десятидворная",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 5,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Днепропетровская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Доватора",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Докучаева",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Домрачевых",
+      "houseRule": "все",
+      "locality": "Казанская усадьба"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Дорожная (Отары)",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Дубровая (Петровский)",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Дудинская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Железноводская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Заводская",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Загородная",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Задне-Борисковская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Задне-Воскресенская",
+      "houseRule": "все",
+      "locality": "Воскресенское"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Задне-Давликеевская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Задне-Мостовая",
+      "houseRule": "все",
+      "locality": "Воскресенское"
+    },
+    {
+      "page": 5,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Задорная",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Заовражная",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Запорожская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Земледельческая",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Землемерная",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Зифа",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420011",
+      "street": "Имянле",
+      "houseRule": "3--18",
+      "locality": "Азамат"
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "5",
+      "postcode": "420049",
+      "street": "Ипподромная",
+      "houseRule": "13/99, 18, 23/78, 29, 31",
+      "locality": ""
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420108",
+      "street": "Ирек",
+      "houseRule": "все",
+      "locality": "Плетени"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Кабанная",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Календарная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Калинина (Отары)",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Канская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Карбышева",
+      "houseRule": "29,58,58а, 60, 60а, 62",
+      "locality": "Горки-1"
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Карбышева",
+      "houseRule": "33, 35, 37, 39, 43, 47/1",
+      "locality": "Горки-1"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420022",
+      "street": "Карима Тинчурина",
+      "houseRule": "25",
+      "locality": ""
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "5",
+      "postcode": "420049",
+      "street": "Качалова",
+      "houseRule": "76, 77, 78, 81, 82, 84, 86/15, 89, 95, 103, 104/2, 120",
+      "locality": ""
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Кисловодская",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Кисловодский пер.",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "Комбайнерская",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Конечная (Петровский)",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Кооперативная",
+      "houseRule": "1-24, 5А,5Б, 7А,7Б,7В, 8А, 15/2, 16А, 19А",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Кооперативная",
+      "houseRule": "Ч(26-36), Н(25-35);26А, 28А,28Б,28В, 28Г, 30А, 34А",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Кояшлы (Петровский)",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Красновидовская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Красноводская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Красноуральская",
+      "houseRule": "все",
+      "locality": "Первомайский"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "Крестьянская",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Крутовская",
+      "houseRule": "все",
+      "locality": "Крутовка"
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Кузнечный пер.",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Кукушкинская",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Кулаевская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Кулибина",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Кульбаш (Петровский)",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Кызыл Яр",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420138",
+      "street": "Лазурная",
+      "houseRule": "1--23",
+      "locality": "Медгородок РКБ"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Лебедева",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "Лесная",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Лесная (Отары)",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 6,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Лесная (Петровский)",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 6,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Линейная",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Лодейная",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Локомотивная",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Лосиная (Петровский)",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Львовская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Люблинская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "Магистральная",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Магнитогорская",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Майкопская (Калининский)",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Майская",
+      "houseRule": "все",
+      "locality": "Первомайский"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Майский пер.",
+      "houseRule": "все",
+      "locality": "Первомайский"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Маковая",
+      "houseRule": "все",
+      "locality": "Лесная поляна"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Малая Кабанная",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Малая Набережная",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Мало-Кузнечный пер.",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Мало-Отарская",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Матроса Железняка",
+      "houseRule": "все",
+      "locality": "Первомайский"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Матюшинская",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Матюшинская (Петровский)",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420138",
+      "street": "Медиков",
+      "houseRule": "1--36",
+      "locality": "Медгородок РКБ"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420138",
+      "street": "Медицинская",
+      "houseRule": "1--44",
+      "locality": "Медгородок-3"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Мелитопольская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420064",
+      "street": "Меридианная (Лесной городок)",
+      "houseRule": "1--30",
+      "locality": "Лесной городок"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Местная",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "12",
+      "postcode": "420011",
+      "street": "Мидхата Булатова",
+      "houseRule": "5",
+      "locality": "Солнечный город"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Миргородская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Модельная",
+      "houseRule": "1/48,5,7,9,10,11,13",
+      "locality": ""
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420054",
+      "street": "Модельная",
+      "houseRule": "6,8",
+      "locality": ""
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420011",
+      "street": "Можжевеловая",
+      "houseRule": "3-7,3А,7А",
+      "locality": "Азамат"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Молдавская (Приволжский р-н)",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Молодежная (Отары)",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Молодежная (Победилово)",
+      "houseRule": "все",
+      "locality": "10 лет Октября"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Молодецкая",
+      "houseRule": "Ч(2-40),Н(1-47),",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Молодецкая",
+      "houseRule": "Ч(42-54), 50А, 55, 57, 57А",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 7,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Молодецкий пер.",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Молодости",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 7,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Мостовая",
+      "houseRule": "все",
+      "locality": "Воскресенское"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Набережная (Отары)",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Наби Даули",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Надеждинская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Надежды Тимашовой",
+      "houseRule": "все",
+      "locality": "Казанская усадьба"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Надпойменная",
+      "houseRule": "118-152",
+      "locality": "Мирный"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Надпойменная",
+      "houseRule": "1-117, 2А, 7А, 11Б, 15Б, 17А, 30Б, 75А, 112А, 116А",
+      "locality": "Мирный"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420022",
+      "street": "Нариманова",
+      "houseRule": "145",
+      "locality": ""
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Нижнекамская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Нижнетагильская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Нижнетагильский пер.",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Николая Фешина",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Нияза Даутова",
+      "houseRule": "все",
+      "locality": "Казанская усадьба"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Новинка",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420022",
+      "street": "Ново-Вахитовская",
+      "houseRule": "все",
+      "locality": "Плетени"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Ново-Давликеевская",
+      "houseRule": "Ч(94-130), Н(159-189),179/2",
+      "locality": "Мирный"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Ново-Давликеевская",
+      "houseRule": "Ч(2-72), Н(1-151), 2А,2Б,2В,2Г,2Д,2Ж,4В,8А,8Б,",
+      "locality": "Мирный"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Новосельская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Новосельская 11-я",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "1",
+      "postcode": "420059",
+      "street": "Нурсултана Назарбаева",
+      "houseRule": "41, 43, 45, 47/113",
+      "locality": ""
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "4",
+      "postcode": "420059",
+      "street": "Нурсултана Назарбаева",
+      "houseRule": "35к.1",
+      "locality": ""
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "5",
+      "postcode": "420049",
+      "street": "Нурсултана Назарбаева",
+      "houseRule": "9/2, 13, 15, 21/64",
+      "locality": ""
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420138",
+      "street": "Нэфис",
+      "houseRule": "5--17",
+      "locality": "Медгородок-3"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Озерная (Отары)",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Онежская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Оранжерейная",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420048",
+      "street": "Оренбургский Проезд",
+      "houseRule": "2,7,87-201,201А",
+      "locality": ""
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Оренбургский тракт",
+      "houseRule": "Ч(2-102), Н(5-59), 4А, 8А,8Б 8В, 24А, 24Б,24В",
+      "locality": ""
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Оренбургский тракт",
+      "houseRule": "4Б",
+      "locality": "ЖК \"IQ дом\""
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Оренбургский тракт",
+      "houseRule": "8Д",
+      "locality": "ЖК \"Манхетен\""
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420048",
+      "street": "Оренбургский тракт",
+      "houseRule": "Н(85–207), Ч(134–142),138А, 138Б, 138В, 140Г",
+      "locality": ""
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420048",
+      "street": "Оренбургский тракт",
+      "houseRule": "138Д (138/4)",
+      "locality": ""
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "12",
+      "postcode": "420048",
+      "street": "Оренбургский тракт",
+      "houseRule": "132",
+      "locality": ""
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "Орловская",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Отарский пер.",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Офицерская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 8,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Охотничья",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "2",
+      "postcode": "420059",
+      "street": "Павлюхина",
+      "houseRule": "89, 95, 97, 99, 101, 103",
+      "locality": ""
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "4",
+      "postcode": "420059",
+      "street": "Павлюхина",
+      "houseRule": "Ч(100–128), 102А, 104А,104Б, 106А,106Б,",
+      "locality": ""
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "4",
+      "postcode": "420059",
+      "street": "Павлюхина",
+      "houseRule": "108Б, 110Г",
+      "locality": "ЖК \"Возрождение\""
+    },
+    {
+      "page": 8,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "4",
+      "postcode": "420059",
+      "street": "Павлюхина",
+      "houseRule": "110В",
+      "locality": "ЖК \"Золотая подкова\""
+    },
+    {
+      "page": 9,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "5",
+      "postcode": "420049",
+      "street": "Павлюхина",
+      "houseRule": "85, 87, 99Б",
+      "locality": ""
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Параллельно-Кисловодская",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Параллельно-Прогонная",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Парниковая",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Пасечная",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 9,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Пензенская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Подлесная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Подольская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Подорожная",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Пожарная",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Пологая",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Полонная",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Поперечно-Авангардная",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Поперечно-Березниковская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Поперечно-Давлекеевская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Поперечно-Заводская",
+      "houseRule": "все",
+      "locality": "Воскресенское"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Поперечно-Кабанная",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Поперечно-Кукушкинская",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Поперечно-Малокабанная",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Поперечно-Молодежная",
+      "houseRule": "все",
+      "locality": "10 лет Октября"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Поперечно-Мостовая",
+      "houseRule": "все",
+      "locality": "Воскресенское"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Поперечно-Отарская",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Поперечно-Прогонная",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Поперечно-Резвая",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Поперечно-Сормовская",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Правды (Отары)",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Прибрежная",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Приветливая",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Приволжская (Отары)",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "Пригородная",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Придорожная",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Приозерная",
+      "houseRule": "все",
+      "locality": "10 лет Октября"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Прогонная",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Продольно-Кукушкинская",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Промысловая",
+      "houseRule": "(1-4),(6-187),52А,63А,66А,72А,80А",
+      "locality": "Калининский"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Промысловая",
+      "houseRule": "5",
+      "locality": ""
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Проселочная",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 9,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Просторная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Профессора Альтшуллера",
+      "houseRule": "все",
+      "locality": "Казанская усадьба"
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Профессора Камая",
+      "houseRule": "Н(3-11),15,15а,17",
+      "locality": "Горки-1"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Профессоров Котельниковых",
+      "houseRule": "все",
+      "locality": "Казанская усадьба"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Радиальная",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "Радищева",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Раздольная",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420011",
+      "street": "Рауиса Гареева",
+      "houseRule": "2, 4",
+      "locality": ""
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420011",
+      "street": "Рауиса Гареева",
+      "houseRule": "78, 82, 90",
+      "locality": "Ферма 2"
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420011",
+      "street": "Рауиса Гареева",
+      "houseRule": "90к.1, 90к.2, 90к.3, 90к.4",
+      "locality": "ЖК \"Тулпар\""
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420011",
+      "street": "Рауиса Гареева",
+      "houseRule": "92, 94, 96, 98, 100, 102к.1,102к.2, 110",
+      "locality": "ЖК \"Соловьиная роща\""
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420011",
+      "street": "Рауиса Гареева",
+      "houseRule": "103, 105, 107, 109, 111к.1, 111к.2, 113, 105/3, 105/4",
+      "locality": "ЖК \"Сказочный лес\""
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Рахима Саттара",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Ризаэтдина Фахретдина",
+      "houseRule": "все",
+      "locality": "Казанская усадьба"
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "1",
+      "postcode": "420059",
+      "street": "Роторная",
+      "houseRule": "29",
+      "locality": ""
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "2",
+      "postcode": "420059",
+      "street": "Роторная",
+      "houseRule": "9, 11",
+      "locality": ""
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "4",
+      "postcode": "420059",
+      "street": "Роторная",
+      "houseRule": "27",
+      "locality": ""
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "4",
+      "postcode": "420059",
+      "street": "Роторная",
+      "houseRule": "27Б,27В,27Д,27Е",
+      "locality": "ЖК \"Симфония\""
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Рощинская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Рубежная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Рубежный пер.",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "Русловая",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Ручьевая",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Рыбацкая",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Садовая (Петровский)",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Садовая (Старое Победилово)",
+      "houseRule": "все",
+      "locality": "Старое Победилово"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Садри Максуди",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Салиха Курбангалиева",
+      "houseRule": "все",
+      "locality": "Казанская усадьба"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420022",
+      "street": "Салиха Сайдашева",
+      "houseRule": "все",
+      "locality": "Плетени"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420021",
+      "street": "Сары Садыковой",
+      "houseRule": "47",
+      "locality": ""
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Свободная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Свободный пер.",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Свободы",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Севастопольская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 10,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Селекционная",
+      "houseRule": "все",
+      "locality": "Первомайский"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Селькоров",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Семидворная",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Сибай",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 10,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Сквозная (Петровский)",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Складская",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420000",
+      "street": "СНТ 50 лет Победы",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "СНТ №3 НПО Завод СК Кирова",
+      "houseRule": "все",
+      "locality": "Крутовка"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420000",
+      "street": "СНТ Березовая роща (Ново-",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420000",
+      "street": "СНТ Вахитовец-1",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420000",
+      "street": "СНТ Волга",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420000",
+      "street": "СНТ Залив (Приволжский)",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420004",
+      "street": "СНТ Сад N1 пенсионеров и инвали",
+      "houseRule": "двосве",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "СНТ Садовод тер.",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420000",
+      "street": "СНТ Труд тер.",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Советская (Петровский)",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 11,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420064",
+      "street": "Солнечная (Лесной городок)",
+      "houseRule": "1--61",
+      "locality": "Лесной городок"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Сормовская",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Сормовский пер.",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Сосновая (Петровский)",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 11,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "2",
+      "postcode": "420049",
+      "street": "Спартаковская",
+      "houseRule": "165",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "5",
+      "postcode": "420049",
+      "street": "Спартаковская",
+      "houseRule": "84к.1, 88б, 121, 123, 125,141",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "12",
+      "postcode": "420000",
+      "street": "СПК Меховщик-1",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "СТ Победа",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420000",
+      "street": "СТ Табигать",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420064",
+      "street": "Столичная",
+      "houseRule": "1--16",
+      "locality": "Лесной городок"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Счастливая",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 11,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Сызранская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 11,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Танковая",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Теньковская",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Техническая",
+      "houseRule": "Н(1-17), Ч(2-44), 3А, 3Б",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "16",
+      "postcode": "420054",
+      "street": "Техническая",
+      "houseRule": "35,39А, 39Б, 41,43",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420021",
+      "street": "Тимер Юл",
+      "houseRule": "все",
+      "locality": "Плетени"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Тихорецкая",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Тобольская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Томская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420054",
+      "street": "Тракторная",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Тульская",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Тупиковая",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420054",
+      "street": "Турбинная",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 11,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Туринская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 11,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Тушинская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Тюменская",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Тюменский пер",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 11,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Угловая",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "2",
+      "postcode": "420059",
+      "street": "Универсиады Проспект",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420011",
+      "street": "Уныш",
+      "houseRule": "1--37",
+      "locality": "Азамат"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Уржумская",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Урожайная",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Урожайный пер.",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Услонская",
+      "houseRule": "все",
+      "locality": "Кукушкино"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420054",
+      "street": "Учительская",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420138",
+      "street": "Уютная",
+      "houseRule": "2--14",
+      "locality": "Медгородок РКБ"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Фасиля Ахметова",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420022",
+      "street": "Фаткуллина",
+      "houseRule": "все",
+      "locality": "Плетени"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420055",
+      "street": "Фахри Насретдинова",
+      "houseRule": "все",
+      "locality": "Казанская усадьба"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420138",
+      "street": "Федора Хребтова",
+      "houseRule": "1-29,129",
+      "locality": "Медгородок-3"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420011",
+      "street": "Ферма 2",
+      "houseRule": "10--98",
+      "locality": "Ферма 2"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420054",
+      "street": "Фермское Шоссе",
+      "houseRule": "2--96",
+      "locality": ""
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "1",
+      "postcode": "420059",
+      "street": "Хади Такташ",
+      "houseRule": "Н(113-127), 123А,123Б",
+      "locality": "им. Лозовского"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "2",
+      "postcode": "420059",
+      "street": "Халева",
+      "houseRule": "Н(1–15)",
+      "locality": ""
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420054",
+      "street": "Холмовая",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Хусаина Мавлютова",
+      "houseRule": "8/20, 10, 12, 14",
+      "locality": "Горки-1"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "9",
+      "postcode": "420101",
+      "street": "Хусаина Мавлютова",
+      "houseRule": "Ч(16-32)",
+      "locality": "Горки-1"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420011",
+      "street": "Хыял",
+      "houseRule": "1--22",
+      "locality": "Азамат"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Цветочная",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "8",
+      "postcode": "420101",
+      "street": "Целинная",
+      "houseRule": "все",
+      "locality": "Старые горки"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Центральная (Отары)",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Центральная (Петровский)",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "18",
+      "postcode": "420005",
+      "street": "Центрально-Отарская",
+      "houseRule": "все",
+      "locality": "Отары"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Чаткы",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Черниговская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Черноозерская",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Чернопрудная",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Карбышева, 47/1",
+      "district": "7",
+      "postcode": "420011",
+      "street": "Чистая",
+      "houseRule": "1--19",
+      "locality": "Азамат"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "4",
+      "postcode": "420059",
+      "street": "Шаляпина",
+      "houseRule": "41,41А, 45",
+      "locality": ""
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "5",
+      "postcode": "420049",
+      "street": "Шаляпина",
+      "houseRule": "4, 12, 14, 25",
+      "locality": ""
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420022",
+      "street": "Шарифа Камала",
+      "houseRule": "1-61,3А,11/38,19А,21А,22А,22Б,30А,49Б",
+      "locality": "Плетени"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420054",
+      "street": "Шевченко",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "3",
+      "postcode": "420048",
+      "street": "Шишкина",
+      "houseRule": "все",
+      "locality": "Первомайский"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "15",
+      "postcode": "420054",
+      "street": "Школьная (Калининский)",
+      "houseRule": "все",
+      "locality": "Калининский"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Школьная (Петровский)",
+      "houseRule": "все",
+      "locality": "Петровский"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "10",
+      "postcode": "420070",
+      "street": "Шпаковская",
+      "houseRule": "все",
+      "locality": "Кояшлы"
+    },
+    {
+      "page": 12,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420005",
+      "street": "Южно-Промышленная",
+      "houseRule": "все",
+      "locality": ""
+    },
+    {
+      "page": 12,
+      "department": "I",
+      "branch": "Павлюхина, 118",
+      "district": "6",
+      "postcode": "420138",
+      "street": "Юкэ",
+      "houseRule": "1--8",
+      "locality": "Медгородок РКБ"
+    },
+    {
+      "page": 13,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "Юл Урам",
+      "houseRule": "все",
+      "locality": "Поповка"
+    },
+    {
+      "page": 13,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "13",
+      "postcode": "420054",
+      "street": "Якты Юл пер.",
+      "houseRule": "все",
+      "locality": "Борисково"
+    },
+    {
+      "page": 13,
+      "department": "II",
+      "branch": "\"Мирный\" ул.Рыбацкая,2",
+      "district": "11",
+      "postcode": "420055",
+      "street": "Ясная",
+      "houseRule": "все",
+      "locality": "Мирный"
+    },
+    {
+      "page": 13,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420022",
+      "street": "Яшель",
+      "houseRule": "все",
+      "locality": "Плетени"
+    },
+    {
+      "page": 13,
+      "department": "II",
+      "branch": "ул.Авангардная, д.89",
+      "district": "17",
+      "postcode": "420022",
+      "street": "Яшляр",
+      "houseRule": "все",
+      "locality": "Плетени"
+    },
+    {
+      "page": 13,
+      "department": "II",
+      "branch": "\"Нефтебаза\", ул.Гаражная 2-я, д.4",
+      "district": "19",
+      "postcode": "420108",
+      "street": "Яшь кыч",
+      "houseRule": "все",
+      "locality": "Поповка"
+    }
+  ]
+}

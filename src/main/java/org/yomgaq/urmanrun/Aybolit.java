@@ -7,7 +7,8 @@ import static org.yomgaq.urmanrun.Barabus.*;
 
 /** Territorial assignment is a join, not Voronoi. Only published explicit addresses are eligible. */
 public final class Aybolit {
- static final String[] MODES={"therapy","infectious"};
+ static final String[] MODES={"therapy","infectious","diabetes"};
+ static final String DIABETES_SOURCE="https://base.garant.ru/414458659/";
  static final int[] SPEEDS={2,3,4,5};
  static final int DETAIL_Z=15;
  static final Map<String,String> ALIASES=new LinkedHashMap<>();
@@ -38,7 +39,7 @@ public final class Aybolit {
    if(candidates.size()!=1)throw new IllegalArgumentException("Clinic address ambiguous "+f+" candidates="+candidates.size());
    var h=candidates.get(0);List<Point> points=new ArrayList<>();
    for(String id:h.entrances){var e=doors.get(id);if(e!=null && !Set.of("service","emergency","exit").contains(e.node.tags().getOrDefault("entrance","")))points.add(Geo.point(e.node.lon(),e.node.lat()));}
-   Geometry shape=poi!=null?Geo.GF.createPoint(org.locationtech.jts.operation.distance.DistanceOp.nearestPoints(h.geometry.getBoundary(),Geo.point(poi.lon(),poi.lat()))[0]):points.isEmpty()?h.geometry.getBoundary():Geo.GF.createMultiPoint(points.toArray(Point[]::new));
+   Geometry shape=poi!=null?Geo.GF.createPoint(org.locationtech.jts.operation.distance.DistanceOp.nearestPoints(h.geometry.getBoundary(),Geo.point(poi.lon(),poi.lat()))[0]):points.isEmpty()||f.path("boundaryOnly").asBoolean()?h.geometry.getBoundary():Geo.GF.createMultiPoint(points.toArray(Point[]::new));
    Point p=poi==null?h.geometry.getInteriorPoint():Geo.point(poi.lon(),poi.lat());clinics.add(new Facility(f.path("id").asText(),f,shape,h.geometry,p.getX(),p.getY()));
    System.out.println("Clinic "+f.path("id").asText()+" "+h.id+" "+p+" entrances "+points.size());
   }
@@ -86,17 +87,17 @@ public final class Aybolit {
   ArrayNode keys=J.createArrayNode();for(var e:cells.entrySet()){Path file=root.resolve(e.getKey()+".json");Files.createDirectories(file.getParent());J.writeValue(file.toFile(),e.getValue());keys.add(e.getKey());}return keys;
  }
  static void calculate(Intake in,Network g,Path pages,int max)throws Exception{
-  Files.createDirectories(pages);var summary=J.createObjectNode();summary.put("model","aybolit-v1");summary.put("sourceAddressKeys",in.sourceKeys.size());summary.put("addressConflicts",in.conflicts.size());summary.put("excludedSourceRows",in.skippedRows);summary.put("houses",in.input.houses());summary.put("origins",in.input.origins().size());
+  Files.createDirectories(pages);var summary=J.createObjectNode();summary.put("model","aybolit-v2");summary.put("sourceAddressKeys",in.sourceKeys.size());summary.put("addressConflicts",in.conflicts.size());summary.put("excludedSourceRows",in.skippedRows);summary.put("houses",in.input.houses());summary.put("origins",in.input.origins().size());
   summary.set("speeds",J.valueToTree(SPEEDS));summary.put("maxZoom",max);summary.put("normMinutes",60);summary.put("detailZoom",DETAIL_Z);summary.put("partial",true);
   ArrayNode fs=summary.putArray("facilities");for(var f:in.clinics){ObjectNode row=(ObjectNode)f.data.deepCopy();row.put("lon",f.lon).put("lat",f.lat);fs.add(row);}
   var profiles=summary.putObject("profiles");List<Origin> origins=in.input.origins();
   Map<String,Integer> ci=new HashMap<>();for(int i=0;i<in.clinics.size();i++)ci.put(in.clinics.get(i).id,i);
   var houseGroups=new ArrayList<List<Integer>>();for(int i=0;i<in.clinics.size();i++)houseGroups.add(new ArrayList<>());
   for(int i=0;i<origins.size();i++){var a=in.assignments.get(addressKey(origins.get(i).address()));if(a!=null)houseGroups.get(ci.get(a.clinic)).add(i);}
-  List<Snap>[] hs=new List[origins.size()];for(int i=0;i<hs.length;i++){var h=origins.get(i);if(in.assignments.containsKey(addressKey(h.address())))hs[i]=g.snap(h.origin(),h.own(),in.input.obstacles(),false);}
+  List<Snap>[] hs=new List[origins.size()];for(int i=0;i<hs.length;i++){var h=origins.get(i);hs[i]=g.snap(h.origin(),h.own(),in.input.obstacles(),false);}
   List<Snap>[] fsnap=new List[in.clinics.size()];for(int i=0;i<fsnap.length;i++){var f=in.clinics.get(i);fsnap[i]=g.snap(f.shape,f.own,in.input.obstacles(),true);}
 
-  for(String mode:MODES){List<Tiles.Mark> gray=new ArrayList<>();for(var h:origins){var a=in.assignments.get(addressKey(h.address()));if(a==null||mode.equals("infectious")&&!a.clinic.startsWith("gkb7-"))gray.add(Tiles.dot(h.lon(),h.lat(),0x88777777,1,90));}Tiles.render(mode+"-unknown",gray,pages,max);}
+  for(String mode:MODES){List<Tiles.Mark> gray=new ArrayList<>();for(var h:origins){var a=in.assignments.get(addressKey(h.address()));if(!mode.equals("diabetes")&&(a==null||mode.equals("infectious")&&!a.clinic.startsWith("gkb7-")))gray.add(Tiles.dot(h.lon(),h.lat(),0x88777777,1,90));}Tiles.render(mode+"-unknown",gray,pages,max);}
   for(int p=0;p<4;p++){
    int bit=1<<p;
    for(String mode:MODES){
@@ -105,14 +106,17 @@ public final class Aybolit {
     ArrayNode details=J.createArrayNode();double assigned=0,unreachable=0,unknown=0;int assignedCount=0;Set<String> houseIds=new HashSet<>();double[] within=new double[SPEEDS.length];double[] above=new double[SPEEDS.length];
     for(int j=0;j<in.clinics.size();j++){
      if(mode.equals("infectious")&&!in.clinics.get(j).id.equals("gkb7-2"))continue;
+     if(mode.equals("diabetes")&&!in.clinics.get(j).id.equals("ked"))continue;
+     if(!mode.equals("diabetes")&&in.clinics.get(j).id.equals("ked"))continue;
      List<Integer> ids=new ArrayList<>(houseGroups.get(j));
+     if(mode.equals("diabetes"))for(int i=0;i<origins.size();i++)ids.add(i);
      if(mode.equals("infectious"))ids.addAll(houseGroups.get(ci.get("gkb7-1")));
      if(ids.isEmpty())continue;
      var f=in.clinics.get(j);List<Seed> seeds=new ArrayList<>();
      for(var s:fsnap[j])for(int v:g.states.get(s.vertex()))seeds.add(new Seed(v,s.m(),j));
      Result r=g.search(seeds,bit);double[] load=new double[g.n];double[] farthest=new double[g.n];
      for(int i:ids){
-      var h=origins.get(i);var a=in.assignments.get(addressKey(h.address()));assigned+=h.weight();assignedCount++;houseIds.add(h.house());
+      var h=origins.get(i);var a=mode.equals("diabetes")?new Assignment("ked","—",DIABETES_SOURCE):in.assignments.get(addressKey(h.address()));assigned+=h.weight();assignedCount++;houseIds.add(h.house());
       Route rt=route(g,r,hs[i],bit);int best=rt.best;double d=rt.distance;distances[i]=best<0?-1:d;
       if(best<0)unreachable+=h.weight();
       else {load[best]+=h.weight();farthest[best]=Math.max(farthest[best],d);for(int k=0;k<SPEEDS.length;k++){if(d<=1000*SPEEDS[k])within[k]+=h.weight();else above[k]+=h.weight();}}
@@ -140,7 +144,7 @@ public final class Aybolit {
     }
     for(int i=0;i<origins.size();i++)if(distances[i]==-2){var h=origins.get(i);unknown+=h.weight();}
     if(Math.abs(assigned+unknown-in.input.weight())>1e-4)throw new AssertionError("Weight accounting");
-    ObjectNode info=profiles.putObject(mode+"-"+PROFILE[p]);info.put("assignedWeight",round(assigned)).put("unknownWeight",round(unknown)).put("unreachableWeight",round(unreachable)).put("assignedOrigins",assignedCount).put("assignedHouses",houseIds.size());info.set("within",J.valueToTree(within));info.set("above",J.valueToTree(above));
+    ObjectNode info=profiles.putObject(mode+"-"+PROFILE[p]);info.put("potentialScenario",mode.equals("diabetes"));info.put("assignedWeight",round(assigned)).put("unknownWeight",round(unknown)).put("unreachableWeight",round(unreachable)).put("assignedOrigins",assignedCount).put("assignedHouses",houseIds.size());info.set("within",J.valueToTree(within));info.set("above",J.valueToTree(above));
     info.set("detailCells",writeDetailCells(details,pages.resolve("details").resolve(mode+"-"+PROFILE[p])));
     for(int k=0;k<SPEEDS.length;k++){if(Math.abs(within[k]+above[k]+unreachable-assigned)>1e-4)throw new AssertionError("Norm accounting");Tiles.render(mode+"-"+PROFILE[p]+"-"+SPEEDS[k],marks.get(k),pages,max);}
     System.out.printf(Locale.ROOT,"%s %s: houses=%d, weight=%.1f unknown=%.1f unreachable=%.1f%n",mode,PROFILE[p],houseIds.size(),assigned,unknown,unreachable);

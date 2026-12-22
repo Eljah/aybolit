@@ -1,0 +1,39 @@
+{
+  "source": "https://t.me/salavatkupere_pol/147",
+  "effectiveDate": "2025-05-05",
+  "downloadDate": "2026-12-22",
+  "type": "pediatrics",
+  "facility": "Поликлиника Салават Купере, Наиля Юсупова 20",
+  "district": "30",
+  "status": "dated announcement; current attachment not yet verified",
+  "rows": [
+    {
+      "street": "Н. Юсупова",
+      "houses": [
+        "4"
+      ]
+    },
+    {
+      "street": "А. Авзаловой",
+      "houses": [
+        "9"
+      ]
+    },
+    {
+      "street": "И. Шакирова",
+      "houses": [
+        "9",
+        "11а",
+        "12/4",
+        "13",
+        "15/6"
+      ]
+    },
+    {
+      "street": "Ген. Махмута Гареева",
+      "houses": [
+        "11/2"
+      ]
+    }
+  ]
+}

@@ -41,5 +41,17 @@
     "osmPoi": 12153279067,
     "osmBuilding": "way:1313106763",
     "ingressNote": "OSM clinic POI inside unlabeled one-storey annex near the addressed residential building; boundary projected from POI, exact public door not mapped."
+  },
+  {
+    "id": "ked",
+    "ru": "Казанский эндокринологический диспансер",
+    "tt": "Казан эндокринология диспансеры",
+    "en": "Kazan Endocrinology Dispensary",
+    "street": "Седова",
+    "number": "3",
+    "source": "https://zdrav.tatar.ru/endo/about",
+    "osmBuilding": "way:87328230",
+    "boundaryOnly": true,
+    "ingressNote": "Clinic occupies the first floor of a residential building, and the exact clinic door is unverified; the building boundary is used rather than residential entrances."
   }
 ]

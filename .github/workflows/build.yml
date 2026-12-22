@@ -1,0 +1,36 @@
+name: Build AYBOLIT tiles
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+      - run: ./reproduce.sh 16
+      - name: Publish calculated data to gh-pages
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git worktree add --detach /tmp/aybolit-pages
+          cd /tmp/aybolit-pages
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            git fetch origin gh-pages
+            git switch -c gh-pages-build FETCH_HEAD
+            git rm -r --ignore-unmatch .
+          else
+            git switch --orphan gh-pages-build
+          fi
+          cp -a "$GITHUB_WORKSPACE/build/pages/." .
+          git add --all
+          git diff --cached --quiet && exit 0
+          git commit -m "Static AYBOLIT results from $GITHUB_SHA"
+          git push origin HEAD:gh-pages

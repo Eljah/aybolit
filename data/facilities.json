@@ -1,0 +1,45 @@
+[
+  {
+    "id": "gkb7-1",
+    "ru": "ГКБ №7, поликлиника №1",
+    "tt": "7 нче шәһәр клиник хастаханәсе, 1 нче сырхауханә",
+    "en": "City Clinical Hospital 7, polyclinic 1",
+    "street": "Маршала Чуйкова",
+    "number": "54",
+    "source": "https://emckzn.ru/departments/polyclinic-1",
+    "osmBuilding": "way:984462569"
+  },
+  {
+    "id": "gkb7-2",
+    "ru": "ГКБ №7, поликлиника №2",
+    "tt": "7 нче шәһәр клиник хастаханәсе, 2 нче сырхауханә",
+    "en": "City Clinical Hospital 7, polyclinic 2",
+    "street": "Адоратского",
+    "number": "40а",
+    "source": "https://www.emckzn.ru/info",
+    "osmBuilding": "way:62194515",
+    "coordinateEvidence": "https://kiberis.ru/?c=11417"
+  },
+  {
+    "id": "gp20",
+    "ru": "Городская поликлиника №20",
+    "tt": "20 нче шәһәр сырхауханәсе",
+    "en": "City polyclinic 20",
+    "street": "Академика Сахарова",
+    "number": "23",
+    "source": "https://poliklinika20kzn.ru/department/academicia-sakharova",
+    "osmBuilding": "relation:18102614"
+  },
+  {
+    "id": "gp20-2",
+    "ru": "ГП №20, отделение №2",
+    "tt": "20 нче сырхауханә, 2 нче бүлек",
+    "en": "City polyclinic 20, branch 2",
+    "street": "Ломжинская",
+    "number": "5",
+    "source": "https://poliklinika20kzn.ru/sites/default/files/documents/5_naimenovanie_uchrezhdeniya_0.pdf",
+    "osmPoi": 12153279067,
+    "osmBuilding": "way:1313106763",
+    "ingressNote": "OSM clinic POI inside unlabeled one-storey annex near the addressed residential building; boundary projected from POI, exact public door not mapped."
+  }
+]

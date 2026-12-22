@@ -1,0 +1,616 @@
+{
+  "sources": [
+    {
+      "id": "gkb7-1",
+      "url": "https://emckzn.ru/departments/polyclinic-1",
+      "accessed": "2026-12-22",
+      "name": "ГКБ №7 — поликлиника №1"
+    },
+    {
+      "id": "gkb7-2",
+      "url": "https://emckzn.ru/departments/polyclinic-2",
+      "accessed": "2026-12-22",
+      "name": "ГКБ №7 — поликлиника №2"
+    },
+    {
+      "id": "gp20",
+      "url": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "accessed": "2026-12-22",
+      "name": "Городская поликлиника №20"
+    }
+  ],
+  "rows": [
+    {
+      "facility": "gkb7-1",
+      "district": "1",
+      "addresses": "Маршала Чуйкова 38,40,42,50,52 Фатыха Амирхана 61,67,69",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "2",
+      "addresses": "Маршала Чуйкова 24,26,30,32,34,36,44,46,48 Фатыха Амирхана 59",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "3",
+      "addresses": "Маршала Чуйкова 12,14,16,18,20,25 Мусина 61,68а",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "4",
+      "addresses": "Фатыха Амирхана 51,53,55,57",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "5",
+      "addresses": "Маршала Чуйкова 29а,29б,29в,35 Мусина 76,78,80",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "6",
+      "addresses": "Мусина 49а,51а,53а,57а,63",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "7",
+      "addresses": "Маршала Чуйкова 22 Мусина 47,49,53,55,59,59а,61а",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "8",
+      "addresses": "Маршала Чуйкова 25А Мусина 68.70,72,74",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "9",
+      "addresses": "Маршала Чуйкова 27,27а,29,31,33",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "10",
+      "addresses": "Маршала Чуйкова 35а,37,39 Фатыха Амирхана 77,79",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "11",
+      "addresses": "Амирхана 30,32,34,38",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "12",
+      "addresses": "Адоратского 45,47,49. Амирхана 40",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "13",
+      "addresses": "Адоратского 43. Чуйкова 59,65,67,67а",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "14",
+      "addresses": "Амирхана 18/41, 22,24,26, 28",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "15",
+      "addresses": "Амирхана 95,99,105,107,109",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "16",
+      "addresses": "Кадышевская 7-12, Адоратского 37,39,41. Чуйкова 59В,59Г",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "17",
+      "addresses": "Амирхана 20А,22А,26А. Чуйкова 51,53,55,57,63",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "18",
+      "addresses": "Чуйкова 43/2,49,59А,63А,69",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "19",
+      "addresses": "Амирхана 91А,91Б,93,97,101,103",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "20",
+      "addresses": "Амирхана 81,83,85,85А,89,91",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "21",
+      "addresses": "Ямашева, дом 48, 50, 52, 58 Мусина, дом 59б/1 Амирхана, дом 14б",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "22",
+      "addresses": "Мусина, дом 59б/2 Ямашева 54/I, II, III Амирхана, дом 12б",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "23",
+      "addresses": "Амирхана, дом 25, 27, 29 Ямашева, дом 54/IV, 56, 60 Лаврентьева, дом 2 (кв. 1 - 108)",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "24",
+      "addresses": "Амирхана, дом 12д, 31, 31а, 33, 35, 37, 41 (с 194 кв.) Лаврентьева, д.2 кв.109-217",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "25",
+      "addresses": "Амирхана, дом 43, 45, 47, 41 (с 1-193), 12е, 12а",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "26",
+      "addresses": "Амирхана, дом 6, 8а, 10, 14а Лаврентьева, дом 4",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "27",
+      "addresses": "Амирхана, дом 2, 2а, 4а, 10а/1, 10а/2 Ямашева, дом 76",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "28",
+      "addresses": "Адоратского, дом 15, 17 Ямашева, дом 82, 84 Амирхана, дом 16/2 Лаврентьева, дом 8а",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "29",
+      "addresses": "Лаврентьева 10, 8 (106-210) Адоратского, дом 19, 21, 23",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "30",
+      "addresses": "Ямашева, дом 74, 78, 88 Лаврентьева, дом 8 (1-105)",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "31",
+      "addresses": "Адоратского 6; Академика Лаврентьева 16; Гаврилова 16; Проспект Ямашева 90,92,94,96",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "32",
+      "addresses": "Проспект Ямашева 100, 102, 102А, 104/1,104/2,110,112",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "33",
+      "addresses": "Адоратского 8,10,20; Академика Лаврентьева 11,14А",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "34",
+      "addresses": "Академика Лаврентьева 9,12,14; Проспект Ямашева 96А",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "35",
+      "addresses": "Гаврилова 2,4,6,10,20Б; Проспект Ямашева 108",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "36",
+      "addresses": "Гаврилова 20,20А,22,22А,26,28,16А",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "37",
+      "addresses": "Гаврилова 8,8А,12,14,18,18А,24А",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "38",
+      "addresses": "Академика Лаврентьева 20,22,28",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "39",
+      "addresses": "Академика Лаврентьева 24,24А,26; Гаврилова 24",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "40",
+      "addresses": "Адоратского 27; Маршала Чуйкова 62,64,66",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "41",
+      "addresses": "Адоратского, 51,53,55,57,35,39Б",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "42",
+      "addresses": "Адоратского 27А,27Б,31,33",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "43",
+      "addresses": "Адоратского, 34В,36В; Гаврилова 56/3; Маршала Чуйкова 79,83,85,89",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "44",
+      "addresses": "Гаврилова 30, 38; Маршала Чуйкова 87,91,93",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "45",
+      "addresses": "Адоратского, 30,36Б ; Кадышевская 2,3,5; Маршала Чуйкова 71,73,75,77",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "46",
+      "addresses": "Адоратского, 28,32,34Б,39А,40,42",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "47",
+      "addresses": "Адоратского 34,36,38; Гаврилова 52,56/1,56/2",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "48",
+      "addresses": "Адоратского, 44,46,52,54,56,66А; Гаврилова 56/6,56/7",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "49",
+      "addresses": "Адоратского 58,60,62,64,66; Гаврилова 54,56/4,56/5",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gkb7-2",
+      "district": "50",
+      "addresses": "Гаврилова, 40/1,40/2,42,44,46,48,50",
+      "source": "https://emckzn.ru/departments/polyclinic-2"
+    },
+    {
+      "facility": "gp20",
+      "district": "1",
+      "addresses": "Проспект Победы 120, 122, 124, 126а,128,142",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "1 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "2",
+      "addresses": "Проспект Победы 144,146,152/33 Сахарова 27,29,31",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "1 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "3",
+      "addresses": "Проспект Победы 156/26,158, 160 Бигичева 3,5,9,11",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "1 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "4",
+      "addresses": "Бигичева 2,4 Вагапова 3,5,9 Сахарова 18, 20",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "1 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "5",
+      "addresses": "Бигичева 10,12,14,16,18,22,24/45 Глушко 37,43",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "1 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "6",
+      "addresses": "Проспект Победы 164,166, 168,172,174,176 Бигичева 13, 13а, 15,17,19 Глушко 47,49",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "1 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "7",
+      "addresses": "Глушко 26,28 Бигичева 23,25,27,28,30,32 Файзи 1,3,7",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "1 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "8",
+      "addresses": "Проспект Победы 178,178а, 178б,182,184,186,190,192 Глушко30, 34,32",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "1 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "9",
+      "addresses": "Бигичева 29,31,33 Файзи 10,10а,11,12,14,15,17",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "1 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "10",
+      "addresses": "Мамадышский тракт 8,10,34,36 Дуслык 4,6 Пер.Дуслык 6 Туганлык 1,3,10,12 Бигичева 35",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "1 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "11",
+      "addresses": "Самосырово, Жк Весна, Большие клыки (см отратная сторона)",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "1 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "21",
+      "addresses": "Закиева 5,7,9,11,13,15,17,21,23,25 Проспект Победы 130",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "3 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "22",
+      "addresses": "Новоселья 4,6,10 Глушко 6,8,10,10а,12 Тыныч 1,3,8 Крутая 2",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "3 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "23",
+      "addresses": "Сахарова 1,3,5,7,13 Закиева 24,39,41,43 Глушко 1,3,4",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "3 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "24",
+      "addresses": "Глушко 14,16а,16/24,20 Вагапова 13,15,23,27,29 Магистральная 20,20а",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "3 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "25",
+      "addresses": "Сахарова 16 Вагапова 4,6,8/15,12,14,16,18,20",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "3 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "26",
+      "addresses": "Глушко 5,7,9/1,9/2,12а,15 Кайбицкой 1,3,12,14,15.",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "3 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "27",
+      "addresses": "Сахарова 6,10,12 Кайбицкой 2,4,5,6,7,8,11 Глушко 14а",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "3 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "28",
+      "addresses": "Глушко 20,22,22а,22б,22в,22г,24 Магистральная 10а,12а,14а,16а,18а",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "3 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "29",
+      "addresses": "Глушко 13,17,19,21,23,31,33,39,41",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "3 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20",
+      "district": "30",
+      "addresses": "Сахарова 15,17,19,21,25 Проспект Победы 132,134, 136, 138, 40, Закиева 37,37Б",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "3 терапевтическое отделение"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "41",
+      "addresses": "Минская 20,22,24,26а,30",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-unconfirmed",
+      "district": "42",
+      "addresses": "Ж.к. Вознесенское Н. Спуск 26,28",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "43",
+      "addresses": "Ломжинская 15 Ю. Фучика 133,135,141,143,145,149,151",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "44",
+      "addresses": "Минская 6,8,10,12,16,18,28 Пр. Победы 106",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "45",
+      "addresses": "Ломжинская 3,5,7,11,13,17",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "46",
+      "addresses": "Чишмяле 9,11,13,15,17 Ю. Фучика 127",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "47",
+      "addresses": "Ломжинская 2,4,6 Проспект Победы 76,80,84,88,90",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "48",
+      "addresses": "Ломжинская 12,14,16,18,20,22,24 Ю. Фучика 131",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "49",
+      "addresses": "Ю. Фучика 115,117,121,123,125,129 Чишмяле 21,",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "50",
+      "addresses": "Н. Спуск 8,8а,8б,8в,8г Ч. Айтматова 1,5,6,7,8,10 Ю. Фучика 78",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "51",
+      "addresses": "Проспект Победы 98,100,102 Ломжинская 1",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "52",
+      "addresses": "Проспект Победы 78 Чишмяле 1",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "53",
+      "addresses": "Завойского 3, 5, 7, 11, 13, 15, 17,17а,19 Ю. Фучика 86,86А",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "54-55",
+      "addresses": "Минская 32,34,36,37,38,40,41 Ю. Фучика 108,110,106а",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "56",
+      "addresses": "Ю. Фучика 94 Н. спуск 1,5,7,14,14а,16,20,20а,20б,20в,22",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "57",
+      "addresses": "Ю. Фучика 96,98,100,102,104,106 Н. спуск 11,13,15",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "58",
+      "addresses": "Минская 42,44,45,46,48,50,51,52,55,56,57",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-2",
+      "district": "59",
+      "addresses": "Минская 59 Н. спуск 21,23,24,25,27,29,33,35,37,39,41,43",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gp20-unconfirmed",
+      "district": "60",
+      "addresses": "",
+      "source": "https://poliklinika20kzn.ru/for-patients/find-your-district",
+      "department": "2 отделение врачей общей практики"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "4",
+      "addresses": "Фатыха Амирхана 71,49",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    },
+    {
+      "facility": "gkb7-1",
+      "district": "6",
+      "addresses": "Фатыха Амирхана 53а,53б Маршала Чуйкова 28",
+      "source": "https://emckzn.ru/departments/polyclinic-1"
+    }
+  ]
+}
